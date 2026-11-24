@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowRight, Bot, Boxes, Camera, ChevronDown, Code2, Cog, Cpu, Database, Menu, MessageCircle, Network, Palette, Play, ShieldCheck, Sparkles, Wrench, X, Zap } from "lucide-react";
+import { ArrowRight, Bot, Boxes, Camera, ChevronDown, Code2, Cog, Cpu, Database, Menu, MessageCircle, Network, Palette, ShieldCheck, Sparkles, Wrench, X, Zap } from "lucide-react";
 
 const themes = [
   ["Ocean", "#16d5f3", "#1688ff"],
@@ -61,7 +61,7 @@ const copy = {
     projectText: "Plataforma empresarial creada para centralizar la operación de una lavandería, facilitar el acceso a cada área de trabajo y mantener cada detalle del servicio organizado.",
     projectItems: ["Interfaz moderna y segura", "Administración de operaciones", "Experiencia clara para el equipo de trabajo"],
     projectButton: "Solicitar una solución similar",
-    liveVideoButton: "Ver proyecto en vivo",
+    liveVideoButton: "Abrir sistema",
     whyKicker: "POR QUE NEXORA",
     whyTitle: "Ingenieria confiable, desde la idea hasta la produccion.",
     trust: [
@@ -121,7 +121,7 @@ const copy = {
     projectText: "Enterprise platform created to centralize laundry operations, simplify access to each work area and keep every service detail organized.",
     projectItems: ["Modern and secure interface", "Operations management", "Clear experience for the work team"],
     projectButton: "Request a similar solution",
-    liveVideoButton: "View live project",
+    liveVideoButton: "Open system",
     whyKicker: "WHY NEXORA",
     whyTitle: "Reliable engineering, from idea to production.",
     trust: [
@@ -302,7 +302,7 @@ export default function Home() {
                 <li>{t.projectItems[2]}</li>
               </ul>
               <div className="project-actions">
-                <a className="primary-button" href="https://www.youtube.com/watch?v=4Aq2ZnmdBy0" target="_blank" rel="noopener noreferrer"><Play size={16} /> {t.liveVideoButton}</a>
+                <a className="primary-button" href="https://loquacious-faun-db9a53.netlify.app/dashboard" target="_blank" rel="noopener noreferrer">{t.liveVideoButton} <ArrowRight size={16} /></a>
                 <a className="secondary-button" href={whatsappUrl} target="_blank" rel="noopener noreferrer">{t.projectButton} <ArrowRight size={16} /></a>
               </div>
             </div>
