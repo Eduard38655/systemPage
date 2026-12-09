@@ -15,67 +15,70 @@ const themes = [
 
 const copy = {
   ES: {
-    nav: ["Inicio", "Servicios", "Inteligencia artificial", "Tecnologias", "Proyectos", "Nosotros"],
+    nav: ["Inicio", "Servicios", "Inteligencia artificial", "Tecnologias", "Nosotros", "Contacto"],
     eyebrow: "Ingenieria tecnologica a tu medida",
-    titleStart: "Construimos el futuro",
-    titleAccent: "digital",
-    titleEnd: "de tu empresa.",
-    hero: "Desarrollamos soluciones inteligentes que ayudan a las empresas a evolucionar. Aplicaciones web, sistemas empresariales e inteligencia artificial para transformar procesos y potenciar negocios.",
-    heroPrimary: "Conoce nuestros servicios",
-    heroSecondary: "Solicita una cotizacion",
-    visual: ["Desarrollo", "ERP", "IA", "Integracion"],
+    titleStart: "Convertimos tus ideas",
+    titleAccent: "en soluciones tecnológicas",
+    titleEnd: "",
+    hero: "Desarrollamos paginas web, aplicaciones, sistemas empresariales e integraciones con inteligencia artificial diseñadas para las necesidades reales de cada negocio.",
+    heroPrimary: "Conocer nuestros servicios",
+    heroSecondary: "Solicitar una cotizacion",
+    visual: ["Desarrollo", "Sistemas", "IA", "Integracion"],
     servicesKicker: "NUESTROS SERVICIOS",
-    servicesTitle: "Soluciones creadas para impulsar tu negocio",
-    servicesIntro: "Soluciones digitales, seguridad electronica y soporte tecnico profesional para tu hogar o negocio.",
+    servicesTitle: "Soluciones tecnológicas para llevar tu negocio al siguiente nivel",
+    servicesIntro: "Creamos tecnología útil, moderna y adaptada a la forma en que trabaja tu empresa.",
     services: [
-      { Icon: Code2, title: "Desarrollo de software", description: "Aplicaciones web, plataformas empresariales y sistemas administrativos personalizados." },
-      { Icon: Boxes, title: "Sistemas ERP", description: "Controla inventarios, finanzas, compras, ventas, nomina y operaciones desde un solo lugar." },
-      { Icon: Cpu, title: "APIs e integraciones", description: "Conecta plataformas, automatiza procesos y construye arquitecturas backend escalables." },
-      { Icon: Bot, title: "Inteligencia artificial", description: "Chatbots, asistentes virtuales, agentes y automatizaciones inteligentes para tu empresa." },
-      { Icon: Camera, title: "Camaras de seguridad", description: "Instalacion profesional, configuracion y monitoreo en tiempo real desde tu celular o central." },
-      { Icon: ShieldCheck, title: "Alarmas y cercos electricos", description: "Instalacion y configuracion de sistemas de seguridad para hogares, comercios y empresas." },
-      { Icon: Network, title: "Configuracion de redes", description: "Configuracion de redes cableadas e inalambricas, optimizacion y soporte tecnico." },
-      { Icon: Cog, title: "Motores para puertas", description: "Instalacion, configuracion y mantenimiento de motores para puertas y portones electricos." },
-      { Icon: Wrench, title: "Computadoras y mantenimiento", description: "Mantenimiento preventivo, optimizacion y soporte tecnico para computadoras." },
+      { Icon: Code2, title: "Desarrollo de paginas web", description: "Sitios modernos y profesionales para negocios, empresas, comercios, restaurantes, hoteles y proyectos digitales." },
+      { Icon: Boxes, title: "Desarrollo de sistemas a medida", description: "Sistemas ERP, CRM, POS, facturacion, inventario, recursos humanos, contabilidad y gestion operativa." },
+      { Icon: Bot, title: "Inteligencia artificial e integracion de IA", description: "Chatbots, asistentes virtuales, automatizacion, analisis de documentos y integracion con modelos de IA." },
+      { Icon: Cog, title: "Automatizacion empresarial", description: "Reduccion de tareas repetitivas mediante reportes, flujos de trabajo, recordatorios e integraciones." },
+      { Icon: Cpu, title: "Desarrollo de aplicaciones", description: "Aplicaciones web, empresariales, mobiles, progresivas y plataformas administrativas desde cualquier dispositivo." },
+      { Icon: Network, title: "Integracion de sistemas y APIs", description: "Conexion de APIs REST, bases de datos, pasarelas de pago y plataformas empresariales." },
+      { Icon: Palette, title: "Diseno y experiencia de usuario", description: "Interfaces modernas, prototipos, dashboards y mejoras de usabilidad y accesibilidad." },
+      { Icon: Wrench, title: "Mantenimiento y soporte tecnologico", description: "Correccion de errores, actualizaciones, mejoras, rendimiento y asistencia tecnica continua." },
     ],
     explore: "Explorar servicio",
     aiKicker: "INTELIGENCIA ARTIFICIAL",
-    aiTitle: "IA para llevar tu negocio mucho mas lejos.",
-    aiText: "Integramos inteligencia artificial en plataformas y procesos empresariales para mejorar la productividad y facilitar decisiones basadas en informacion.",
-    aiItems: ["Automatizacion inteligente", "Asistentes y agentes IA", "Integracion con ERP y CRM"],
+    aiTitle: "IA para llevar tu negocio mucho mas lejos",
+    aiText: "Incorporamos inteligencia artificial en paginas web, aplicaciones y sistemas empresariales para crear experiencias mas inteligentes y automatizar tareas.",
+    aiItems: ["Chatbots y asistentes virtuales", "Integracion con OpenAI y Gemini", "Automatizacion y analisis inteligente"],
+    customKicker: "SOLUCIONES PERSONALIZADAS",
+    customTitle: "Necesitas algo diferente?",
+    customText: "Desarrollamos soluciones desde cero, teniendo en cuenta los procesos, objetivos y necesidades de cada cliente.",
+    customButton: "Cuentanos tu idea",
+    customTagline: "No te adaptes a un sistema. Construyamos un sistema que se adapte a ti.",
     techKicker: "TECNOLOGIAS",
-    techTitle: "Un ecosistema moderno y flexible",
+    techTitle: "Tecnologia e innovacion",
+    techIntro: "Trabajamos con tecnologias modernas y seleccionamos las herramientas segun los objetivos y la complejidad de cada proyecto.",
     techCategories: [
-      ["Lenguajes", "JavaScript, TypeScript, C#, Python, Java, PHP, Go, SQL"],
-      ["Frontend", "React, Next.js, Vue.js, HTML5, CSS3, Tailwind CSS"],
-      ["Backend", "Node.js, ASP.NET Core, Express.js, APIs REST"],
-      ["Bases de datos", "SQL Server, PostgreSQL, MySQL, MongoDB, Redis"],
-      ["Inteligencia artificial", "OpenAI, modelos LLM, procesamiento de lenguaje natural, agentes IA"],
-      ["Nube y DevOps", "Microsoft Azure, AWS, Docker, GitHub, IIS"],
+      ["Frontend", "React, Next.js y interfaces web modernas"],
+      ["Backend", "APIs, servicios y aplicaciones escalables"],
+      ["Bases de datos", "Soluciones SQL y NoSQL segun el proyecto"],
+      ["Cloud", "Desarrollo y despliegue en servicios en la nube"],
+      ["Integraciones", "Conexiones REST, pagos y plataformas externas"],
+      ["Inteligencia artificial", "Modelos, asistentes, agentes y automatizaciones"],
     ],
-    portfolioKicker: "PORTAFOLIO",
-    portfolioTitle: "Proyectos que resuelven necesidades reales",
-    portfolioIntro: "Una muestra de soluciones digitales diseñadas para optimizar operaciones empresariales.",
-    projectCategory: "Sistema administrativo",
-    projectTitle: "Olivos Lavandería",
-    projectText: "Plataforma empresarial creada para centralizar la operación de una lavandería, facilitar el acceso a cada área de trabajo y mantener cada detalle del servicio organizado.",
-    projectItems: ["Interfaz moderna y segura", "Administración de operaciones", "Experiencia clara para el equipo de trabajo"],
-    projectButton: "Solicitar una solución similar",
-    liveVideoButton: "Abrir sistema",
-    whyKicker: "POR QUE NEXORA",
-    whyTitle: "Ingenieria confiable, desde la idea hasta la produccion.",
-    trust: [
-      ["Seguridad", "Buenas practicas y proteccion desde el diseño."],
-      ["Escalabilidad", "Arquitecturas preparadas para crecer."],
-      ["Automatizacion", "Procesos mas eficientes y menos trabajo manual."],
+    processKicker: "COMO TRABAJAMOS",
+    processTitle: "De la idea a una solucion funcional",
+    process: [
+      ["Escuchamos tu idea", "Conocemos tu negocio y entendemos lo que necesitas."],
+      ["Planificamos la solucion", "Definimos funcionalidades, tecnologias y alcance."],
+      ["Desarrollamos tu proyecto", "Construimos una solucion adaptada a tus requerimientos."],
+      ["Probamos y entregamos", "Verificamos su funcionamiento y realizamos la puesta en marcha."],
+      ["Te acompanamos", "Ofrecemos mantenimiento y mejoras segun tus necesidades."],
     ],
-    footerText: "Soluciones digitales, sistemas empresariales e inteligencia artificial para impulsar tu negocio.",
+    finalKicker: "TIENES UNA IDEA?",
+    finalTitle: "Hagamosla realidad",
+    finalText: "No necesitas conocer de programación ni saber qué tecnologías utilizar. Explícanos qué necesitas y te ayudaremos a encontrar la solución tecnológica adecuada.",
+    finalButton: "Solicitar una cotizacion",
+    finalTagline: "Tecnologia diseñada alrededor de tus necesidades.",
+    footerText: "Tecnología diseñada alrededor de tus necesidades.",
     footerServices: "Servicios",
     footerCompany: "Empresa",
     footerContact: "Contacto",
   },
   EN: {
-    nav: ["Home", "Services", "Artificial intelligence", "Technologies", "Projects", "About"],
+    nav: ["Home", "Services", "Artificial intelligence", "Technologies", "About", "Contact"],
     eyebrow: "Technology engineering tailored to you",
     titleStart: "We build the future",
     titleAccent: "digital",
@@ -103,8 +106,14 @@ const copy = {
     aiTitle: "AI to take your business much further.",
     aiText: "We integrate artificial intelligence into business platforms and processes to improve productivity and support data-driven decisions.",
     aiItems: ["Intelligent automation", "AI assistants and agents", "ERP and CRM integration"],
+    customKicker: "CUSTOM SOLUTIONS",
+    customTitle: "Need something different?",
+    customText: "We develop solutions from scratch, taking into account each client's processes, goals and needs.",
+    customButton: "Tell us your idea",
+    customTagline: "Do not adapt to a system. Let's build a system that adapts to you.",
     techKicker: "TECHNOLOGIES",
     techTitle: "A modern and flexible ecosystem",
+    techIntro: "We work with modern technologies and select tools based on each project's goals and complexity.",
     techCategories: [
       ["Languages", "JavaScript, TypeScript, C#, Python, Java, PHP, Go, SQL"],
       ["Frontend", "React, Next.js, Vue.js, HTML5, CSS3, Tailwind CSS"],
@@ -129,6 +138,20 @@ const copy = {
       ["Scalability", "Architectures prepared to grow."],
       ["Automation", "More efficient processes and less manual work."],
     ],
+    processKicker: "HOW WE WORK",
+    processTitle: "From idea to a working solution",
+    process: [
+      ["We listen to your idea", "We learn about your business and understand what you need."],
+      ["We plan the solution", "We define features, technologies and scope."],
+      ["We develop your project", "We build a solution adapted to your requirements."],
+      ["We test and deliver", "We verify functionality and complete the launch."],
+      ["We support you", "We provide maintenance and improvements as needed."],
+    ],
+    finalKicker: "HAVE AN IDEA?",
+    finalTitle: "Let's make it real",
+    finalText: "You do not need to know programming or decide which technologies to use. Tell us what you need and we will help you find the right technology solution.",
+    finalButton: "Request a quote",
+    finalTagline: "Technology designed around your needs.",
     footerText: "Digital solutions, enterprise systems and artificial intelligence to grow your business.",
     footerServices: "Services",
     footerCompany: "Company",
@@ -219,7 +242,7 @@ export default function Home() {
         </a>
         <nav className={menuOpen ? "nav-links open" : "nav-links"} aria-label={language === "ES" ? "Navegacion principal" : "Main navigation"}>
           <a href="#inicio">{t.nav[0]}</a><a href="#servicios">{t.nav[1]}</a><a href="#ia">{t.nav[2]}</a>
-          <a href="#tecnologias">{t.nav[3]}</a><a href="#proyectos">{t.nav[4]}</a><a href="#nosotros">{t.nav[5]}</a>
+          <a href="#tecnologias">{t.nav[3]}</a><a href="#personalizadas">{t.nav[4]}</a><a href="#contacto">{t.nav[5]}</a>
         </nav>
         <div className="nav-actions">
           <button className="language-button" onClick={changeLanguage} aria-label={language === "ES" ? "Cambiar a ingles" : "Switch to Spanish"}>{language}</button>
@@ -263,8 +286,20 @@ export default function Home() {
           <div className="neural-panel reveal-on-scroll" data-reveal="right"><div className="neural-core"><Cpu size={56} /></div>{[0,1,2,3,4,5].map((item) => <span className={`node node-${item}`} key={item} />)}</div>
         </section>
 
+        <section className="section custom-section" id="personalizadas">
+          <div className="custom-copy reveal-on-scroll" data-reveal="left">
+            <span className="kicker">{t.customKicker}</span>
+            <h2>{t.customTitle}</h2>
+            <p>{t.customText}</p>
+            <strong>{t.customTagline}</strong>
+          </div>
+          <a className="primary-button reveal-on-scroll" data-reveal="right" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+            {t.customButton} <ArrowRight size={18} />
+          </a>
+        </section>
+
         <section className="section" id="tecnologias">
-          <div className="section-heading compact reveal-on-scroll" data-reveal="up"><div><span className="kicker">{t.techKicker}</span><h2>{t.techTitle}</h2></div></div>
+          <div className="section-heading compact reveal-on-scroll" data-reveal="up"><div><span className="kicker">{t.techKicker}</span><h2>{t.techTitle}</h2></div><p>{t.techIntro}</p></div>
           <div className="stack-grid">
             {[
               { Icon: Code2, title: t.techCategories[0][0], items: t.techCategories[0][1] },
@@ -283,42 +318,30 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section projects-section" id="proyectos">
-          <div className="section-heading reveal-on-scroll" data-reveal="up">
-            <div><span className="kicker">{t.portfolioKicker}</span><h2>{t.portfolioTitle}</h2></div>
-            <p>{t.portfolioIntro}</p>
+        <section className="section process-section" id="nosotros">
+          <div className="section-heading compact reveal-on-scroll" data-reveal="up">
+            <div><span className="kicker">{t.processKicker}</span><h2>{t.processTitle}</h2></div>
           </div>
-          <article className="project-card reveal-on-scroll" data-reveal="zoom">
-            <div className="project-image">
-              <img src="/proyecto-lavanderia.png" alt={language === "ES" ? "Sistema Olivos Lavandería para inicio de sesión y gestión empresarial" : "Olivos Laundry system for login and business management"} />
-            </div>
-            <div className="project-copy">
-              <span className="project-category">{t.projectCategory}</span>
-              <h3>{t.projectTitle}</h3>
-              <p>{t.projectText}</p>
-              <ul>
-                <li>{t.projectItems[0]}</li>
-                <li>{t.projectItems[1]}</li>
-                <li>{t.projectItems[2]}</li>
-              </ul>
-              <div className="project-actions">
-                <a className="primary-button" href="https://loquacious-faun-db9a53.netlify.app/dashboard" target="_blank" rel="noopener noreferrer">{t.liveVideoButton} <ArrowRight size={16} /></a>
-                <a className="secondary-button" href={whatsappUrl} target="_blank" rel="noopener noreferrer">{t.projectButton} <ArrowRight size={16} /></a>
-              </div>
-            </div>
-          </article>
+          <div className="process-grid">
+            {t.process.map(([title, copy], index) => (
+              <article className="process-card reveal-on-scroll" data-reveal="up" key={title}>
+                <span className="process-number">{String(index + 1).padStart(2, "0")}</span>
+                <h3>{title}</h3>
+                <p>{copy}</p>
+              </article>
+            ))}
+          </div>
         </section>
 
-        <section className="section trust-section" id="nosotros">
-          <div className="trust-copy reveal-on-scroll" data-reveal="left"><span className="kicker">{t.whyKicker}</span><h2>{t.whyTitle}</h2></div>
-          <div className="trust-grid">
-            {[
-              { Icon: ShieldCheck, title: t.trust[0][0], copy: t.trust[0][1] },
-              { Icon: Network, title: t.trust[1][0], copy: t.trust[1][1] },
-              { Icon: Zap, title: t.trust[2][0], copy: t.trust[2][1] },
-            ].map(({ Icon, title, copy }) => (
-              <article className="reveal-on-scroll" data-reveal="up" key={title}><Icon size={24} /><h3>{title}</h3><p>{copy}</p></article>
-            ))}
+        <section className="section final-section" id="contacto">
+          <div className="reveal-on-scroll" data-reveal="left">
+            <span className="kicker">{t.finalKicker}</span>
+            <h2>{t.finalTitle}</h2>
+            <p>{t.finalText}</p>
+          </div>
+          <div className="final-actions reveal-on-scroll" data-reveal="right">
+            <a className="primary-button" href={whatsappUrl} target="_blank" rel="noopener noreferrer">{t.finalButton} <ArrowRight size={18} /></a>
+            <strong>{t.finalTagline}</strong>
           </div>
         </section>
 
@@ -326,7 +349,7 @@ export default function Home() {
       <footer className="footer">
         <div className="footer-brand reveal-on-scroll" data-reveal="up"><img src="/nexora-logo.png" alt="Nexora Technologies" /><p>{t.footerText}</p></div>
         <div className="reveal-on-scroll" data-reveal="up"><strong>{t.footerServices}</strong><a href="#servicios">{t.services[0].title}</a><a href="#servicios">{t.services[4].title}</a><a href="#ia">{t.services[3].title}</a></div>
-        <div className="reveal-on-scroll" data-reveal="up"><strong>{t.footerCompany}</strong><a href="#proyectos">{t.nav[4]}</a><a href="#nosotros">{t.nav[5]}</a><a href={whatsappUrl} target="_blank" rel="noopener noreferrer">{t.footerContact}</a></div>
+        <div className="reveal-on-scroll" data-reveal="up"><strong>{t.footerCompany}</strong><a href="#personalizadas">{t.nav[4]}</a><a href="#nosotros">{t.nav[3]}</a><a href={whatsappUrl} target="_blank" rel="noopener noreferrer">{t.footerContact}</a></div>
         <div className="reveal-on-scroll" data-reveal="up"><strong>{t.footerContact}</strong><a href={whatsappUrl} target="_blank" rel="noopener noreferrer">+1 829 916 0676</a><span>Technology that transforms businesses.</span></div>
       </footer>
       <a className="whatsapp-float" href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label={language === "ES" ? "Contactar por WhatsApp" : "Contact via WhatsApp"}><MessageCircle size={26} /><span>WhatsApp</span></a>
